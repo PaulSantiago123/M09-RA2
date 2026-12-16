@@ -1,4 +1,3 @@
-import java.util.concurrent.ThreadLocalRandom;
 
 public class Filosof extends Thread {
 
@@ -19,7 +18,7 @@ public class Filosof extends Thread {
         return forquillaDreta;
     }
 
-    public void setForq tuillaDreta(Forquilla forquillaDreta) {
+    public void setForquillaDreta(Forquilla forquillaDreta) {
         this.forquillaDreta = forquillaDreta;
     }
 
@@ -34,5 +33,7 @@ public class Filosof extends Thread {
     public int getGana() {
         return gana;
     }
+
+    
 
 }
